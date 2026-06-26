@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local data / models
+data/chroma/
+data/documents/*
+!data/documents/.gitkeep
+
+# Env
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
